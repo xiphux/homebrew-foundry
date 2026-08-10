@@ -1,25 +1,25 @@
 class Foundry < Formula
   desc "CLI for managing AI agent workspaces using git worktrees and terminal automation"
   homepage "https://github.com/xiphux/foundry"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xiphux/foundry/releases/download/v0.5.0/foundry-aarch64-apple-darwin.tar.xz"
-      sha256 "26f4bd444832dfde8266ca1559eea27374c421939d7fac65452deae1cfed8b24"
+      url "https://github.com/xiphux/foundry/releases/download/v0.6.0/foundry-aarch64-apple-darwin.tar.xz"
+      sha256 "e9ed581231e253b59d303da72ec00f575255e4625fd566bfb738ad586fd15f17"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xiphux/foundry/releases/download/v0.5.0/foundry-x86_64-apple-darwin.tar.xz"
-      sha256 "37c42c25c077a747b731dcb667d63b6d0f0f44e1f059a68d9875be564a3dce0f"
+      url "https://github.com/xiphux/foundry/releases/download/v0.6.0/foundry-x86_64-apple-darwin.tar.xz"
+      sha256 "37721915e7bbb03a262b9e054f2f5e1ab26daf73f74e3ad58d6b562c55e96d3d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xiphux/foundry/releases/download/v0.5.0/foundry-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5605b3d1611e51d447fe6f9a11734c96deb7776442a4c20fef2d046aff92620f"
+      url "https://github.com/xiphux/foundry/releases/download/v0.6.0/foundry-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "13ccaa268db69a4db6fa03e41ee6a6f73fd7516a3eb234119206a4911e9bd9b3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xiphux/foundry/releases/download/v0.5.0/foundry-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "08716dbe698ee2257b449a6a998ef7a9d8da894a18ee67e4d0b56b12f4f7b685"
+      url "https://github.com/xiphux/foundry/releases/download/v0.6.0/foundry-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "14277a6c09e742a36ea749a16f6c97afb642cd92c80462bc38b3fd77c56439e8"
     end
   end
   license "GPL-3.0-only"
